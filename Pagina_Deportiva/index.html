@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="Encabezado">
+        <h1>Club Deportivo</h1>
+        <img src="img/1600w-CwnW56rMPJ8.webp" alt="Logo" width="100">
+        <p>Pasión, Tradición y Gloria desde 1920</p>
+    </header>
+    <nav class="Menu">
+        <ul>
+            <li><a href="#Inicio">Inicio</a></li>
+            <li><a href="#Noticias">Noticias</a></li>
+            <li><a href="#Jugadores">Jugadores</a></li>
+            <li><a href="#Galeria">Galeria</a></li>
+            <li><a href="#Momentos">Momentos</a></li> <li><a href="#Contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="Inicio">
+            <h2>Bienvenidos al Club Deportivo</h2>
+            <p>Somos más que un equipo de fútbol, somos una familia. Con más de 100 años de historia, representamos los valores del deporte, la dedicación y el trabajo en equipo </p>
+
+            <h3>Próximo partido</h3>
+            <p><strong>CD vs Atlético Sur </strong></p>
+            <p>Estadio Azul - sábado 15 de Junio, 20:00h</p>
+            <p><a href="Entradas.html">¡Consigue tus entradas aquí!</a></p>
+
+            <h3>Último Resultado</h3>
+            <p>CD 3 - 1 Real</p>
+            <p>Goles: Martinez (2), Rodriguez (1)</p>
+        </section>
+
+        <section id="Noticias">
+            <h2>Noticias Destacadas</h2>
+
+            <article>
+                <h3> Nueva Contratación: Diego Torres</h3>
+                <p>El Club Deportivo anuncia la incorporación del mediocampista Diego Torres, proveniente del FC victoria. Con 28 años y amplia experiencia en primera división, se espera que fortalezca nuestro centro centro del campo.</p>
+                <p><em>Publicado: 5 Junio, 2023.</em></p>
+            </article>
+
+            <article>
+
+                <h3>Inauguración de la nueva academia juvenil.</h3>
+                <p>Este mes hemos inaugurado nuestras nuevas instalaciones para la academia de fútbol base, con capacidad para 200 jóvenes entre 6 y 18 años. Un paso más en nuestro compromiso con el desarrollo del fútbol local.</p>
+                <p><em>Publicado: 1 Junio, 2023</em></p>
+            </article>
+        </section>
+
+        <section id="Jugadores">
+            <h2>Jugadores Destacados</h2>
+            <table>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Posición</th>
+                    <th>Partidos</th>
+                    <th>Goles</th>
+                </tr>
+                <tr>
+                    <td>Carlos Martinez</td>
+                    <td>Delantero</td>
+                    <td>24</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td>Javier Rodriguez</td>
+                    <td>Centrocampista</td>
+                    <td>26</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Miguel Sanchez</td>
+                    <td>Portero</td>
+                    <td>28</td>
+                    <td>-</td>
+                </tr>
+            </table>
+            <p><a href="jugadores.html">Ver plantilla completa</a></p>
+        </section>
+        <section id="Galeria">
+            <h2>Galeria</h2>
+            <img src="https://media.elcomercio.com/wp-content/uploads/2024/05/g-68-1024x683.jpg" alt="Equipo celebrando gol" width="300">
+            <img src="https://thumbs.dreamstime.com/b/un-estadio-lleno-de-gente-animando-partido-f%C3%BAtbol-hinchas-en-el-campeonato-enciende-por-la-noche-401963824.jpg" alt="Estadio lleno" width="350">
+            <img src="https://bcoach.app/wp-content/uploads/2022/11/entrenamiento-de-fuerza-para-futbol.jpg" alt="Entrenamiento" width="375">
+            <p><a href="Galeria.html">Ver más fotos</a></p>
+        </section>
+
+        <section id="Momentos">
+            <h2>Momentos Destacados</h2>
+           <!--Insertar Vídeo de Youtube-->
+           <iframe width="560" height="315" src="https://www.youtube.com/embed/oynYiIopu9o?si=EYEd3398v7lSs9SZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <p>¡Revive los mejores momentos de nuestra última victoria 3-1 Contra el Real!</p>
+        </section>
+
+        <section id="Contacto">
+            <h2>Contacta Con Nosotros</h2>
+            <form action="#">
+                <fieldset>
+                    <legend>Información Personal</legend>
+                    <label for="Nombre">Nombre Completo</label><br>
+                    <input type="text" id="Nombre" name="Nombre" required><br><br>
+
+                    <label for="Email">Correo Electrónico:</label><br>
+                    <input type="text" id="Email" name="Email" required><br><br>
+
+                    <label for="Teléfono">Teléfono (Opcional):</label><br>
+                    <input type="tel" id="Teléfono" name="Teléfono"><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu mensaje</legend>
+                    <label for="Asunto">Asunto:</label><br>
+                    <select name="Asunto" id="Asunto">
+                        <option value="General">Consulta General</option>
+                        <option value="Entradas">Información Sobre entradas</option>
+                        <option value="Socios">Información Para Socios</option>
+                        <option value="Prensa">Prensa y Medios</option>
+                        <option value="Otros">Otros</option>
+                    </select><br><br>
+
+                    <label for="Mensaje">Mensaje</label><br>
+                    <textarea name="Mensaje" id="Mensaje" rows="5" cols="40"></textarea><br><br>
+
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="Si">
+                        Suscribete al boletín de noticias.
+                    </label><br><br>
+                </fieldset>
+
+                <input type="submit" value="Enviar Mensaje">
+                <input type="reset" value="Limpiar Formulario">
+            </form>
+        </section>
+    </main>
+    <footer>
+    <section>
+        <div>
+            <h3>Club Deportivo</h3>
+            <p>Av. del Deporte, 123</p>
+            <p>28000 Ciudad Azul</p>
+            <p>Teléfono: +34 912 345 678</p>
+            <p>Email: info@clubdeportivo.es</p>
+        </div>
+
+        <div>
+            <h3>Siguenos en:</h3>
+            <ul>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#"></a>Youtube</li>
+            </ul>
+        </div>
+    </section>
+    <div>
+        <p>&copy; 2025 Club Deportivo. Todos los Derechos reservados.</p>
+        <p><a href="privacidad.html">Política de Privacidad</a> <a href="cookies.html"></a></p>
+    </div>
+    </footer>
+</body>
+</html>
